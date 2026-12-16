@@ -18,4 +18,5 @@ SCG18（AU版Galaxy A23 5G）向けのPixelOS13です。
 10.PCに「PASS!」と表示されたらSCG18は操作しないままUSBを切断し、再接続する  
 11.APスロットでsuper.tarを焼く  
 12.PCに「PASS!」と表示されたらUSBを切断し、Recoveryに入ってWipe data/factory resetを実行する  
+
 これでカスタムROMの導入は完了です。
